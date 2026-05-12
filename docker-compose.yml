@@ -1,6 +1,6 @@
 services:
   webmail:
-    image: ghcr.io/root-fr/jmap-webmail:latest
+    image: ghcr.io/root-fr/jmap-webmail:latest@sha256:251e2306f2335695be27c7fa9cd96e970fe47fbf9233ae62579ebbe561ce0882
     ports:
       - "3000:3000"
     env_file:
